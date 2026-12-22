@@ -1,56 +1,56 @@
 {
-  "updated_at": "2026-12-22 06:10",
+  "updated_at": "2026-12-23 04:28",
   "total_capital_initial": 100000.0,
   "target_capital": 120000.0,
-  "current_net_worth": 92143.53,
-  "fund_market_value": 17628.67,
+  "current_net_worth": 91581.56,
+  "fund_market_value": 17066.7,
   "cash_remaining": 74514.86,
-  "cumulative_pnl": -7856.47,
-  "today_estimated_pnl": 139.18,
-  "gap_to_120k": 27856.47,
-  "required_return_pct": 30.23,
+  "cumulative_pnl": -8418.44,
+  "today_estimated_pnl": -562.08,
+  "gap_to_120k": 28418.44,
+  "required_return_pct": 31.03,
   "holdings": [
     {
       "code": "021277",
       "name": "廣發全球精選股票(QDII)C",
       "tag": "全球科技QDII",
-      "nav": 5.1553,
-      "nav_date": "2026-12-18",
-      "daily_pct": 1.08,
-      "value": 3975.61,
+      "nav": 5.164,
+      "nav_date": "2026-12-21",
+      "daily_pct": 0.17,
+      "value": 3982.32,
       "cost": 5241.42,
-      "pnl": -1265.81,
-      "pnl_pct": -24.15,
-      "rsi": 56.9,
+      "pnl": -1259.1,
+      "pnl_pct": -24.02,
+      "rsi": 54.7,
       "signal": "🟡 震盪持有 (嚴控倉位)"
     },
     {
       "code": "012733",
       "name": "易方達人工智能ETF聯接A",
       "tag": "A股AI算力",
-      "nav": 1.6313,
-      "nav_date": "2026-12-21",
-      "daily_pct": 0.78,
-      "value": 7159.43,
+      "nav": 1.5677,
+      "nav_date": "2026-12-22",
+      "daily_pct": -3.9,
+      "value": 6880.31,
       "cost": 10000.0,
-      "pnl": -2840.57,
-      "pnl_pct": -28.41,
-      "rsi": 47.3,
-      "signal": "🟡 震盪持有 (嚴控倉位)"
+      "pnl": -3119.69,
+      "pnl_pct": -31.2,
+      "rsi": 31.9,
+      "signal": "🟢 超賣區間 (觀察分批補倉)"
     },
     {
       "code": "020722",
       "name": "國壽安保數字經濟股票A",
       "tag": "硬科技動能",
-      "nav": 1.8838,
-      "nav_date": "2026-12-21",
-      "daily_pct": 0.64,
-      "value": 6493.63,
+      "nav": 1.7998,
+      "nav_date": "2026-12-22",
+      "daily_pct": -4.46,
+      "value": 6204.07,
       "cost": 10243.72,
-      "pnl": -3750.09,
-      "pnl_pct": -36.61,
-      "rsi": 43.7,
-      "signal": "🟡 震盪持有 (嚴控倉位)"
+      "pnl": -4039.65,
+      "pnl_pct": -39.44,
+      "rsi": 31.4,
+      "signal": "🟢 超賣區間 (觀察分批補倉)"
     }
   ],
   "defensive_watchlist": [
@@ -58,25 +58,25 @@
       "code": "007721",
       "name": "天弘中證紅利低波動100聯接A",
       "role": "高股息防禦壓艙石",
-      "nav": 2.1355,
-      "daily_pct": 1.39,
-      "rsi": 48.5
+      "nav": 2.1471,
+      "daily_pct": 0.54,
+      "rsi": 47.3
     },
     {
       "code": "000216",
       "name": "華安黃金易ETF聯接A",
       "role": "宏觀避險對沖",
-      "nav": 2.7263,
-      "daily_pct": -0.44,
-      "rsi": 54.9
+      "nav": 2.6878,
+      "daily_pct": -1.41,
+      "rsi": 52.2
     },
     {
       "code": "110020",
       "name": "易方達滬深300ETF聯接A",
       "role": "核心寬基均衡",
-      "nav": 1.6565,
-      "daily_pct": -0.05,
-      "rsi": 27.5
+      "nav": 1.6442,
+      "daily_pct": -0.74,
+      "rsi": 24.5
     }
   ]
 }
